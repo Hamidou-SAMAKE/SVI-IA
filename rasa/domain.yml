@@ -1,0 +1,75 @@
+version: "3.1"
+
+intents:
+  - saluer
+  - consulter_solde
+  - effectuer_virement
+  - envoyer_message
+  - passer_appel
+  - bloquer_carte
+  - demander_salomon
+  - demander_barca
+  - demander_mali
+  - demander_issa
+  - demander_marieme
+  - demander_renseignements_bancaires
+  - ouvrir_google
+  - ouvrir_youtube
+  - dire_au_revoir
+  - hors_sujet
+
+entities:
+  - recipient
+
+responses:
+  utter_saluer:
+    - text: "Bonjour ! Je suis SAM, votre assistant IA. Que puis-je faire pour vous ?"
+
+  utter_consulter_solde:
+    - text: "Votre solde actuel est de 1 250,50 €. Tout semble en ordre."
+
+  utter_demander_renseignements_bancaires:
+    - text: "Je peux vous donner votre solde ou bloquer votre carte. Que voulez-vous faire ?"
+
+  utter_effectuer_virement:
+    - text: "C'est noté. Je prépare le transfert de fonds immédiatement."
+
+  utter_envoyer_message:
+    - text: "Le message a été rédigé et envoyé avec succès."
+
+  utter_passer_appel:
+    - text: "D'accord, je lance l'appel tout de suite."
+
+  utter_bloquer_carte:
+    - text: "ALERTE : Votre carte a été bloquée par sécurité. Veuillez contacter votre banque pour la suite."
+
+  utter_salomon:
+    - text: "Salomon est un étudiant de la classe INGC2."
+
+  utter_barca:
+    - text: "C'est le meilleur club au monde !"
+
+  utter_mali:
+    - text: "Le Mali est le plus grand pays d'Afrique de l'Ouest avec une superficie de 1 241 238 km carré."
+
+  utter_issa:
+    - text: "C'est le frère jumeau de Hamidou."
+
+  utter_marieme:
+    - text: "Marième est une étudiante de la classe INGC2."
+
+  utter_ouvrir_google:
+    - text: "J'ouvre Google pour vous."
+
+  utter_ouvrir_youtube:
+    - text: "Je lance YouTube."
+
+  utter_default:
+    - text: "Désolé, je n'ai pas bien compris. Peux-tu répéter plus doucement ?"
+
+  utter_au_revoir:
+    - text: "Au revoir ! À bientôt."
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

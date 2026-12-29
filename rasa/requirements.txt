@@ -1,0 +1,3 @@
+# Python 3.10 obligatoire (Rasa 3.6 ne s'installe pas sur Python 3.11 et plus)
+rasa==3.6.21
+setuptools<81

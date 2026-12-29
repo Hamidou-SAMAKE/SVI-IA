@@ -1,0 +1,127 @@
+version: "3.1"
+
+nlu:
+- intent: saluer
+  examples: |
+    - bonjour
+    - salut
+    - hello
+    - bonsoir
+
+- intent: consulter_solde
+  examples: |
+    - Je veux consulter mon solde.
+    - Peux-tu me dire mon solde ?
+    - Montre-moi mon solde.
+    - Quel est le montant de mon solde ?
+    - Combien j’ai sur mon compte ?
+    - C’est quoi mon solde actuel ?
+    - Dis-moi si je suis à découvert.
+
+- intent: effectuer_virement
+  examples: |
+    - Je veux effectuer un virement.
+    - Fais-moi un virement de 100€.
+    - Je voudrais envoyer de l'argent à [Jean](recipient).
+    - Transfère 50€ à [Pierre](recipient).
+    - Je veux envoyer de l'argent à [Sophie](recipient).
+    - Fait moi un virement de 200€.
+    - Envoie 20 euros à [Marie](recipient).
+
+- intent: envoyer_message
+  examples: |
+    - Peux-tu envoyer un message à [Paul](recipient) ?
+    - Écris à [Marie](recipient) pour lui dire que je suis en retard.
+    - Envoie un SMS à [mon frère](recipient).
+    - Message à [Sophie](recipient) : "Je t’appelle plus tard."
+
+- intent: passer_appel
+  examples: |
+    - Appelle [Pierre](recipient) s'il te plaît.
+    - Tu peux appeler [Sophie](recipient) ?
+    - J’ai besoin que tu appelles [Julie](recipient).
+    - Appel [Pierre](recipient), vite !
+
+- intent: bloquer_carte
+  examples: |
+    - Je souhaite bloquer ma carte bancaire.
+    - J’ai perdu ma carte, il faut la bloquer immédiatement.
+    - Ma carte a été volée, peux-tu la bloquer ?
+    - Bloque ma carte maintenant.
+
+- intent: demander_salomon
+  examples: |
+    - parle moi de salomon
+    - qui est salomon
+    - salomon est comment
+
+- intent: demander_barca
+  examples: |
+    - le barça
+    - barça
+    - que penses-tu du barça
+    - c'est quoi le barça
+
+- intent: demander_mali
+  examples: |
+    - Tu peux me dire quoi sur le Mali
+    - parle moi du mali
+    - c'est quoi le mali
+    - informations sur le mali
+
+- intent: demander_issa
+  examples: |
+    - Qui est Issa
+    - c'est qui issa
+    - parle moi d'issa
+
+- intent: demander_marieme
+  examples: |
+    - Qui est Marième
+    - c'est qui marième
+    - parle moi de marième
+
+- intent: dire_au_revoir
+  examples: |
+    - au revoir
+    - à bientôt
+    - bye bye
+    - quitter
+    - au revoir sam
+
+- intent: demander_renseignements_bancaires
+  examples: |
+    - je voudrais des informations bancaires
+    - j'ai besoin de renseignements sur ma banque
+    - donne-moi des renseignements bancaires
+    - quels services bancaires proposes-tu
+    - que peux-tu faire pour mon compte bancaire
+
+- intent: ouvrir_google
+  examples: |
+    - ouvre google
+    - ouvrir google
+    - peux-tu ouvrir google
+    - lance google s'il te plaît
+    - va sur google
+
+- intent: ouvrir_youtube
+  examples: |
+    - ouvre youtube
+    - ouvrir youtube
+    - peux-tu ouvrir youtube
+    - mets youtube s'il te plaît
+    - va sur youtube
+
+- intent: hors_sujet
+  examples: |
+    - quel temps fait-il aujourd'hui
+    - quelle heure est-il
+    - raconte-moi une blague
+    - donne-moi une recette de cuisine
+    - qui a gagné le match hier
+    - comment faire un gâteau
+    - quelle est la capitale du Japon
+    - il va pleuvoir ce soir
+    - chante-moi une chanson
+    - combien font deux plus deux

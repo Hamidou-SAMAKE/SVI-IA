@@ -1,0 +1,89 @@
+version: "3.1"
+
+# Chaque intention declenche une seule reponse : des regles suffisent,
+# et elles fonctionnent a n'importe quel moment de la conversation.
+rules:
+  - rule: Accueil
+    steps:
+    - intent: saluer
+    - action: utter_saluer
+
+  - rule: Consulter le solde
+    steps:
+    - intent: consulter_solde
+    - action: utter_consulter_solde
+
+  - rule: Effectuer un virement
+    steps:
+    - intent: effectuer_virement
+    - action: utter_effectuer_virement
+
+  - rule: Bloquer la carte
+    steps:
+    - intent: bloquer_carte
+    - action: utter_bloquer_carte
+
+  - rule: Renseignements bancaires
+    steps:
+    - intent: demander_renseignements_bancaires
+    - action: utter_demander_renseignements_bancaires
+
+  - rule: Envoyer un message
+    steps:
+    - intent: envoyer_message
+    - action: utter_envoyer_message
+
+  - rule: Passer un appel
+    steps:
+    - intent: passer_appel
+    - action: utter_passer_appel
+
+  - rule: Ouvrir Google
+    steps:
+    - intent: ouvrir_google
+    - action: utter_ouvrir_google
+
+  - rule: Ouvrir YouTube
+    steps:
+    - intent: ouvrir_youtube
+    - action: utter_ouvrir_youtube
+
+  - rule: Repondre sur Salomon
+    steps:
+    - intent: demander_salomon
+    - action: utter_salomon
+
+  - rule: Repondre sur Barca
+    steps:
+    - intent: demander_barca
+    - action: utter_barca
+
+  - rule: Repondre sur Mali
+    steps:
+    - intent: demander_mali
+    - action: utter_mali
+
+  - rule: Repondre sur Issa
+    steps:
+    - intent: demander_issa
+    - action: utter_issa
+
+  - rule: Repondre sur Marieme
+    steps:
+    - intent: demander_marieme
+    - action: utter_marieme
+
+  - rule: Dire au revoir
+    steps:
+    - intent: dire_au_revoir
+    - action: utter_au_revoir
+
+  - rule: Question hors sujet
+    steps:
+    - intent: hors_sujet
+    - action: utter_default
+
+  - rule: Phrase non comprise
+    steps:
+    - intent: nlu_fallback
+    - action: utter_default

@@ -1,0 +1,17 @@
+# Environnements virtuels
+.venv-*/
+venv*/
+
+# Modeles entraines et caches Rasa (regeneres par scripts/train_rasa.sh)
+rasa/models/
+.rasa/
+
+# Fichiers audio
+*.wav
+*.mp3
+
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
